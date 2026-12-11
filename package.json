@@ -1,0 +1,13 @@
+{
+  "name": "restaurant-f197",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A restaurant website featuring a menu, a photo gallery, and opening hours information.",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "pg": "^8.12.0"
+  }
+}
